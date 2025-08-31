@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+pandas
+numpy
+requests
+python-dotenv
+anthropic
+google-generativeai
+nltk
+textblob
+vaderSentiment
+gunicorn
